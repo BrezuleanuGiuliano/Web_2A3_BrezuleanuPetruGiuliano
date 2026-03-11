@@ -1,0 +1,104 @@
+
+body {
+    font-family: Verdana, sans-serif;
+    color: #333;
+    padding: 20px;
+    line-height: 1.5;
+    max-width: 1000px;
+}
+
+
+h1 {
+    background-color: #f0f8ff; 
+    text-align: center;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #637f94; 
+    margin-top: 30px;
+}
+
+.tabel-echipa {
+    width: 600px;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.tabel-echipa th, .tabel-echipa td {
+    border: 1px solid #14181b;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.tabel-echipa thead {
+    background-color: #819aae;
+    color: rgb(23, 21, 21);
+}
+
+.tabel-echipa tbody tr:nth-child(even) {
+    background-color: #f2f7fb;
+}
+
+
+.card-eroare {
+    border: 1px solid #ddd; 
+    border-radius: 4px; 
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    
+    
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    
+}
+
+.card-eroare h3 {
+    color: #a52a2a; 
+    margin-top: 0;
+    font-size: 1.2em;
+}
+
+.card-eroare p {
+    margin: 8px 0;
+}
+
+
+.form-fieldset {
+    width: 600px;
+    border: 1px solid #a52a2a; 
+    padding: 15px 20px;
+    background-color: #ffffff;
+}
+
+.form-fieldset legend {
+    color: #a52a2a;
+    padding: 0 5px;
+}
+
+.tabel-formular {
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+
+.aliniere-dreapta {
+    text-align: right;
+    padding-right: 10px;
+}
+
+.align-sus {
+    vertical-align: top;
+}
+
+
+.btn-raporteaza {
+    background-color: #637f94;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}

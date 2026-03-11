@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 2 - Catalog Online</title>
+    <link rel="stylesheet" href="ex.css">
+</head>
+<body>
+    <main>
+        <h1>Catalog online</h1>
+        
+        <section>
+            <h2>Detalii proiect</h2>
+            <p><strong>Descriere proiect:</strong> aplicatie web care permite gestionarea situatiei academice a studentilor...</p>
+        </section>
+
+        <section class="tabel-container">
+            <p style="text-align: center; font-weight: bold;">Echipa proiect</p>
+            <div class="tabel-grid">
+                <div class="grid-header">Nr</div>
+                <div class="grid-header">Nume</div>
+                <div class="grid-header">Functie</div>
+                
+                <div class="grid-cell">1</div>
+                <div class="grid-cell">Popescu Marian</div>
+                <div class="grid-cell">👑 Manager Proiect</div>
+                
+                <div class="grid-cell">2</div>
+                <div class="grid-cell">Apetrei Diana</div>
+                <div class="grid-cell">🐞 Tester</div>
+                
+                <div class="grid-cell">3</div>
+                <div class="grid-cell">Sandu Raluca</div>
+                <div class="grid-cell">💻 Programator</div>
+
+                <div class="grid-cell">4</div>
+                <div class="grid-cell">Radu Daniel</div>
+                <div class="grid-cell">💻 Programator</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Lista erori</h2>
+            <div class="card-eroare">
+                <h3>💥 Eroare afisare tabel</h3>
+                <p>In pagina administratorului, modul de afisare al tabelului cu datele utilizatorilor nu este conform cu specificatia.</p>
+                <p><strong>Raportat de:</strong> Apetrei Diana</p>
+                <p><strong>Data:</strong> 12 Aprilie 2025</p>
+            </div>
+            <div class="card-eroare">
+                <h3>💥 Eroare login</h3>
+                <p>Utilizatorul se poate inregistra cu parola reintrodusa gresit...</p>
+                <p><strong>Raportat de:</strong> Popescu Marian</p>
+                <p><strong>Data:</strong> 12 Aprilie 2025</p>
+            </div>
+        </section>
+
+        <h2>Adauga eroare</h2>
+        <form>
+            <fieldset class="form-fieldset">
+                <legend><strong>Descriere eroare</strong></legend>
+                <div class="form-row">
+                    <label>Titlu</label>
+                    <input type="text" placeholder="Dati un titlu">
+                </div>
+                <div class="form-row">
+                    <label>Descriere</label>
+                    <textarea rows="5"></textarea>
+                </div>
+                <div class="form-row">
+                    <label></label>
+                    <button type="submit" class="btn-raporteaza">Raporteaza</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>
